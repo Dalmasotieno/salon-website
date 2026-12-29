@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nancy Beauty Salon &amp; Spa</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav><strong class="logo">Nancy<small>Beauty Salon &amp; Spa</small></strong><div class="menu"><a href="#services">Styles &amp; prices</a><a href="#visit">Find us</a><a class="book" href="#book">Book now</a></div></nav>
+  <h1>Walk out feeling brand new.</h1>
+  <p>Braids from KSh 800, hair care and nails. Pick your style and book your space in a minute.</p>
+  <div class="actions">
+    <a class="button" href="#services">Choose a service</a>
+    <a class="button outline" href="https://wa.me/254743826266">Chat on WhatsApp</a>
+  </div>
+  <p class="info">Open Monday to Saturday, 8:00 to 19:00<br>Ngong Lane Plaza, 1st Floor, Kilimani, Nairobi</p>
+</header>
+
+<main>
+<section class="perks">
+  <h2>Sit back, sip and stay connected</h2>
+  <p>Your comfort is on us while we do your hair.</p>
+  <ul>
+    <li><span>☕</span><strong>Free thick tea</strong>A warm cup while you relax</li>
+    <li><span>📶</span><strong>Free Wi-Fi</strong>Chat, work or stream as we style</li>
+  </ul>
+  <a class="button" href="#book">Book your seat</a>
+</section>
+
+<section id="services">
+  <h2>Services and prices</h2>
+  <div id="list"></div>
+  <p class="note"><strong>Don't see your style? We've got you.</strong> Bring a photo of the look you love. We style all kinds of hair at friendly, negotiable prices.<br>
+  <a class="button" href="https://wa.me/254743826266?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20hairstyle.">Chat with us on WhatsApp</a></p>
+</section>
+
+<section id="book" class="booking">
+  <h2>Book your visit</h2>
+  <p id="total" aria-live="polite"></p>
+  <div class="fields">
+    <label>Your name<input id="name" autocomplete="name"></label>
+    <label>Phone number<input id="phone" type="tel" autocomplete="tel" placeholder="07XX XXX XXX"></label>
+    <label>Date<input id="date" type="date"></label>
+  </div>
+  <p id="error" role="alert"></p>
+  <button class="button" id="send">Book my space</button>
+  <p>We only use your number for your booking.</p>
+</section>
+</main>
+
+<footer id="visit">
+  <h2>Your next great look is waiting</h2>
+  <p>Come for the style, stay for the free tea and Wi-Fi.</p>
+  <div class="contact">
+    <p><strong>📍 Find us</strong>Ngong Lane Plaza, 1st Floor<br>Kilimani, Nairobi</p>
+    <p><strong>🕗 Opening hours</strong>Monday to Saturday<br>8:00 to 19:00</p>
+  </div>
+  <div class="actions">
+    <a class="button" href="https://www.google.com/maps/search/?api=1&query=Ngong+Lane+Plaza+Kilimani+Nairobi">Get directions</a>
+    <a class="button outline" href="tel:+254743826266">Call 0743 826 266</a>
+    <a class="button outline" href="https://wa.me/254743826266">WhatsApp us</a>
+  </div>
+  <p class="copy">© 2026 Nancy Beauty Salon &amp; Spa</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
